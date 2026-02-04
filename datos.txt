@@ -1,0 +1,30 @@
+IP VPS: 195.200.4.215
+Contraseña VPS: 21545S/dfdsf812
+ssh root@195.200.4.215
+
+Contraseña traefik encuestador: 215sdfsd522
+
+htpasswd -nb admin 215sdfsd522
+admin:$apr1$NAZ3mfKL$JL81tlCzL8xh5lgyzE26x/
+
+scp MailuApis/.env root@195.200.4.215scp MailuApis/.env root@195.200.4.215
+
+scp security-middlewares-routing/.env root@195.200.4.215:/root/Platcom/
+scp security-middlewares-routing/docker-compose.yml root@195.200.4.215:/root/Platcom/
+scp phpmyadmin root@195.200.4.215:/root/Platcom/
+scp MailuApis/.env root@195.200.4.215:/root/Platcom/cabichui/MailuApis
+scp docker-compose.yml root@195.200.4.215:/root/Platcom/cabichui
+
+scp ./security-middlewares-routing/docker-compose.yml root@195.200.4.215:/root/Platcom
+
+scp .env hector@192.168.100.196:/root/gestarea/
+
+scp .env root@195.200.4.215:/root/Platcom/encuestador
+
+
+scp .env root@195.200.4.215:/root/Platcom/agent_journalist/
+scp .docker-compose.yml root@195.200.4.215:/root/Platcom/encuestador/
+scp -r security-middlewares-routing/phpmyadmin root@195.200.4.215:/root/Platcom/
+
+
+Identificador token whatsapp: dsfdsf22215

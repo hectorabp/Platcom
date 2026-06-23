@@ -1,5 +1,5 @@
 IP VPS: 195.200.4.215
-Contraseña VPS: 21545S/dfdsf812
+Contraseña VPS: tnnM)QX(k2?Oy,XE
 ssh root@195.200.4.215
 
 Contraseña traefik encuestador: 215sdfsd522
